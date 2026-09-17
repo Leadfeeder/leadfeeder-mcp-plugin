@@ -49,6 +49,18 @@ Most skills are read-only and consume no credits. Where credits apply, the plugi
 
 ---
 
+## 🛟 Support
+
+Need help? Reach the Leadfeeder team via the [Help Center](https://help.leadfeeder.com/en/) or the [contact page](https://www.leadfeeder.com/contact/).
+
+---
+
+## 🔒 Privacy
+
+This plugin talks to the Leadfeeder MCP server on your behalf. See the [Leadfeeder Privacy Policy](https://www.leadfeeder.com/privacy/) for how your data is handled.
+
+---
+
 ## License
 
-Apache 2.0
+Licensed under the [Apache License 2.0](LICENSE). See [`NOTICE`](NOTICE) for trademark and attribution terms.
